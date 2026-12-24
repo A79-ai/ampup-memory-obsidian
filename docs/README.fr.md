@@ -91,8 +91,8 @@ des étapes suivantes. Si le plugin ne trouve pas le serveur, il vous affiche ce
 
 ### 2. Installer le plugin
 
-Le plugin n'est pas encore dans le répertoire des plugins communautaires d'Obsidian. Installez-le donc de l'une de ces
-deux façons :
+Si vous trouvez AmpUp Memory dans Settings → Community plugins → Browse, installez-le depuis cet écran. S'il n'y figure
+pas encore, utilisez l'une de ces deux façons :
 
 - **Avec [BRAT](https://github.com/TfTHacker/obsidian42-brat)** : ajoutez un plugin bêta et collez
   `https://github.com/A79-ai/ampup-memory-obsidian`.

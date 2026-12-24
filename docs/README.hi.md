@@ -88,7 +88,8 @@ versions अभी इस plugin के साथ काम नहीं कर�
 
 ### 2. Plugin install करें
 
-यह plugin अभी Obsidian की community plugin directory में नहीं है, इसलिए इसे इन दो में से किसी एक तरीके से install करें:
+अगर AmpUp Memory आपको Settings → Community plugins → Browse में मिले, तो वहीं से install करें। अगर वह अभी वहाँ नहीं है, तो इन
+दो में से कोई एक तरीका अपनाएँ:
 
 - **[BRAT](https://github.com/TfTHacker/obsidian42-brat) से**: एक beta plugin जोड़ें और
   `https://github.com/A79-ai/ampup-memory-obsidian` paste करें।

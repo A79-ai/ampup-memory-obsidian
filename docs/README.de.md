@@ -90,8 +90,8 @@ ignorieren. Findet das Plugin den Server nicht, zeigt es Ihnen diese Schritte an
 
 ### 2. Das Plugin installieren
 
-Das Plugin steht noch nicht im Community-Plugin-Verzeichnis von Obsidian. Installieren Sie es deshalb auf einem dieser
-beiden Wege:
+Wenn Sie AmpUp Memory unter Settings → Community plugins → Browse finden, installieren Sie es dort. Ist es dort noch
+nicht aufgeführt, nutzen Sie einen dieser beiden Wege:
 
 - **Mit [BRAT](https://github.com/TfTHacker/obsidian42-brat)**: ein Beta-Plugin hinzufügen und
   `https://github.com/A79-ai/ampup-memory-obsidian` einfügen.
